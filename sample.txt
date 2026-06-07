@@ -1,0 +1,3 @@
+Data Structures and Algorithms are important for software development.
+Data compression helps reduce storage space.
+Huffman Coding is a lossless compression technique.
